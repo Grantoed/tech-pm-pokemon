@@ -1,6 +1,6 @@
 # Pokemon Collection App
 
-A simple full-stack application demonstrating how **Frontend**, **Backend**, and **Database** work together.
+A simple full-stack application demonstrating how **Frontend**, **Backend**, and **Database** work together. test
 
 ## 🏗️ Architecture
 
